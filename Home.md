@@ -1,6 +1,3 @@
-Welcome to the can-cli-rs wiki!
-
-
 ## Getting Started
 ### Dependencies
 - [cross](https://github.com/mu-zero-HYPERLOOP/can-cli-rs/wiki/Cross%E2%80%90compiling-for-the-raspberry-pi) for cross-compiling for the raspberry pi
