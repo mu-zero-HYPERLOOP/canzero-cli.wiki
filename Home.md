@@ -1,3 +1,8 @@
+# `CANzero`
+
+> A CAN communication toolchain developed for mu-zero HYPERLOOP.
+
+
 ## Getting Started
 ### Dependencies
 - [cross](https://github.com/mu-zero-HYPERLOOP/can-cli-rs/wiki/Cross%E2%80%90compiling-for-the-raspberry-pi) for cross-compiling for the raspberry pi
